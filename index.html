@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<title>Spin & Win – Try Your Luck Today!</title>
+	<meta name="description" content="Spin & Win – fun, secure, and fast rewards. Mobile-first game portal landing with exclusive bonuses for new users." />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="styles.css" />
+	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23ff7a18'/%3E%3Cpath d='M50 10 L60 50 L50 90 L40 50 Z' fill='white'/%3E%3C/svg%3E" />
+</head>
+<body>
+	<div id="cursor-glow"></div>
+
+	<!-- Site Header (brand only) -->
+	<div class="site-header">
+		<div class="container header-inner solo">
+			<a href="#" class="brand">Spin & Win</a>
+		</div>
+	</div>
+
+	<header class="hero">
+		<div class="hero-inner container">
+			<div class="wheel-wrap">
+				<div class="wheel" id="heroWheel" aria-label="Spin wheel preview" role="img">
+					<svg viewBox="-110 -130 220 250" width="260" height="260" class="hero-wheel-svg">
+						<!-- fixed pointer at top -->
+						<polygon points="0,-118 -9,-100 9,-100" fill="#ffffff" />
+						<g id="heroWheelGroup" class="heroWheelGroup">
+							<circle r="108" fill="#1a1a1f" stroke="#4b4b58" stroke-width="6"/>
+							<g id="heroSegments"></g>
+							<circle r="18" fill="#0f0f13" stroke="#fff" stroke-width="3"/>
+						</g>
+					</svg>
+				</div>
+			</div>
+
+			<div class="hero-copy">
+				<h1>Spin & Win – Try Your Luck Today!</h1>
+				<p class="sub">छोटा प्रयास – बड़ा मज़ा 🎁 Exclusive Bonus for New Users!</p>
+				<div class="cta-row">
+					<a class="btn btn-cta" href="https://dreambetx.cc" target="_blank" rel="noopener">Play Now</a>
+				</div>
+				<div class="trust-bar">100% Secure • Instant Withdrawals • Fun & Rewards</div>
+			</div>
+		</div>
+	</header>
+
+	<section id="how" class="how-it-works container" aria-label="How it works">
+		<h2>How It Works</h2>
+		<div class="steps">
+			<div class="card step">
+				<div class="icon">👉</div>
+				<h3>Tap to Spin</h3>
+				<p>Start with a tap and watch the wheel go!</p>
+			</div>
+			<div class="card step">
+				<div class="icon">🪙</div>
+				<h3>Win Rewards</h3>
+				<p>Exciting prizes and bonuses await.</p>
+			</div>
+			<div class="card step">
+				<div class="icon">🎉</div>
+				<h3>Instant Fun</h3>
+				<p>Fast, colorful, and made for mobile fun.</p>
+			</div>
+		</div>
+	</section>
+
+	<section id="bonus" class="banner">
+		<div class="banner-inner container">
+			<div class="marquee" aria-label="Exclusive Bonus">
+				<span>🎁 Deposit ₹200 – Get ₹100 Bonus | Limited Offer! </span>
+				<span>🎁 Deposit ₹200 – Get ₹100 Bonus | Limited Offer! </span>
+				<span>🎁 Deposit ₹200 – Get ₹100 Bonus | Limited Offer! </span>
+			</div>
+		</div>
+	</section>
+
+	<section id="spin" class="preview" aria-label="Game Preview">
+		<div class="container">
+			<h2>Spin & Win</h2>
+			<p class="sub" style="text-align:center; color:#b9b9c2; margin-bottom:10px;">One spin could change everything — place your round and let the wheel decide your fate!</p>
+			<div class="preview-wrap">
+				<div class="svg-wheel" id="svgWheel">
+					<svg viewBox="-110 -130 220 250" width="300" height="300" aria-label="Spin wheel">
+						<defs>
+							<linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+								<stop offset="0%" stop-color="#333" />
+								<stop offset="100%" stop-color="#111" />
+							</linearGradient>
+						</defs>
+						<!-- fixed pointer at top -->
+						<polygon points="0,-118 -10,-98 10,-98" fill="#ffd166" stroke="#222" stroke-width="1"/>
+						<g class="wheelGroup" id="wheelGroup">
+							<circle r="108" fill="url(#rim)" stroke="#4b4b58" stroke-width="6"/>
+							<g id="segments"></g>
+							<circle r="14" fill="#0f0f13" stroke="#fff" stroke-width="3"/>
+						</g>
+					</svg>
+				</div>
+				<div class="bet-options">
+					<button class="chip" data-amt="10">₹10</button>
+					<button class="chip" data-amt="50">₹50</button>
+					<button class="chip" data-amt="100">₹100</button>
+					<button class="chip" data-amt="500">₹500</button>
+				</div>
+				<button id="spinBtn" class="btn btn-cta btn-center">🎯 Spin to Win</button>
+				<a class="btn btn-cta btn-center" href="https://dreambetx.cc" target="_blank" rel="noopener">Play on dreambetx.cc</a>
+			</div>
+		</div>
+	</section>
+
+	<section id="reviews" class="social-proof" aria-label="Testimonials">
+		<div class="container">
+			<h2>Trusted by Players Everywhere</h2>
+			<div class="reviews rich">
+				<div class="bubble">
+					<div class="meta">
+						<img class="avatar" src="https://api.dicebear.com/7.x/thumbs/svg?seed=Aditi" alt="Aditi avatar" width="36" height="36"/>
+						<div>
+							<strong>Aditi</strong>
+							<div class="rating">★★★★★ <span class="time">2 days ago</span></div>
+						</div>
+					</div>
+					<p>Got my bonus instantly after my first spin. Smooth and super fun!</p>
+				</div>
+				<div class="bubble">
+					<div class="meta">
+						<img class="avatar" src="https://api.dicebear.com/7.x/thumbs/svg?seed=Rohan" alt="Rohan avatar" width="36" height="36"/>
+						<div>
+							<strong>Rohan</strong>
+							<div class="rating">★★★★☆ <span class="time">this week</span></div>
+						</div>
+					</div>
+					<p>Colors are awesome, the wheel looks great on mobile. Kids cheer every spin!</p>
+				</div>
+				<div class="bubble">
+					<div class="meta">
+						<img class="avatar" src="https://api.dicebear.com/7.x/thumbs/svg?seed=Priya" alt="Priya avatar" width="36" height="36"/>
+						<div>
+							<strong>Priya</strong>
+							<div class="rating">★★★★★ <span class="time">today</span></div>
+						</div>
+					</div>
+					<p>Trusted site. Withdrawal hit my UPI in minutes. Highly recommend!</p>
+				</div>
+			</div>
+			<div class="live-counter">12,614+ Active Players <span id="liveCount"></span></div>
+		</div>
+	</section>
+
+	<section class="final-cta" aria-label="Final Call to Action">
+		<div class="container">
+			<h2>Your Turn to Try Luck 🎉</h2>
+			<div class="final-buttons">
+				<a class="btn btn-success" href="https://dreambetx.cc/free" target="_blank" rel="noopener">Play Free Now</a>
+				<a class="btn btn-warn" href="https://dreambetx.cc/deposit" target="_blank" rel="noopener">Deposit & Win</a>
+			</div>
+			<div class="badges">
+				<span>🔒 SSL Secure</span>
+				<span>📱 Mobile Friendly</span>
+				<span>⚡ Fast Payouts</span>
+			</div>
+		</div>
+	</section>
+
+	<footer class="footer">
+		<div class="container">
+			<small>© <span id="year"></span> Spin & Win Portal. All rights reserved.</small>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html> 
